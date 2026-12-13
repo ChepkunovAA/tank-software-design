@@ -21,9 +21,9 @@ public class GameLoop {
     }
 
     public void update(float tick, List<AbstractAction> actions) {
+        removeDestroyedObjects();
         executeActions(actions);
         advanceObjects(tick);
-        removeDestroyedObjects();
     }
 
     private void executeActions(List<AbstractAction> actions) {

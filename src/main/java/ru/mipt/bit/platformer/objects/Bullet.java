@@ -18,7 +18,7 @@ public class Bullet extends FieldObject {
     private final int damage;
 
     private float movementProgress = 0f;
-    private static final float MOVEMENT_SPEED = 0.1f;
+    private static final float MOVEMENT_SPEED = 10f;
 
     public Bullet(GameWorld world, GridPoint2 coordinates,
                   Direction direction, int damage) {
@@ -40,6 +40,9 @@ public class Bullet extends FieldObject {
     @Override
     public void live(float tick) {
         if (isDestroyed()) {
+            return;
+        }
+        if (movementProgress == 0f && tryHitObjectAt(coordinates)) {
             return;
         }
         movementProgress = continueProgress(movementProgress, tick, MOVEMENT_SPEED);

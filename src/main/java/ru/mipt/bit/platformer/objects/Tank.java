@@ -28,7 +28,7 @@ public class Tank extends FieldObject implements Healthable {
     private final int maxHitpoints;
     private final int damage;
 
-    private static final float DEFAULT_MOVEMENT_SPEED = 0.4f;
+    private static final float DEFAULT_MOVEMENT_SPEED = 2.5f;
     private static final int DEFAULT_HITPOINTS = 100;
     private static final int DEFAULT_DAMAGE = 10;
 
@@ -111,12 +111,12 @@ public class Tank extends FieldObject implements Healthable {
             return;
         }
 
-        lastShootMoment = System.currentTimeMillis();
         Direction tankDirection = getDirectionByRotation(this.rotation);
         GridPoint2 bulletCoordinates = new GridPoint2(this.coordinates).add(tankDirection.getShift());
         if (!world.isInBounds(bulletCoordinates)) {
             return;
         }
+        lastShootMoment = System.currentTimeMillis();
         world.addObject(new Bullet(world, bulletCoordinates, tankDirection, damage));
     }
 

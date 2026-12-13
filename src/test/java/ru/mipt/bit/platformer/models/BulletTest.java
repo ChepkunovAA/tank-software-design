@@ -81,6 +81,20 @@ public class BulletTest {
     }
 
     @Test
+    public void bulletDamagesTankStandingOnSpawnCellBeforeFlight() {
+        Tank tank = new Tank(model, new GridPoint2(3, 2));
+        model.addObject(tank);
+        Bullet bullet = new Bullet(model, new GridPoint2(3, 2), Direction.RIGHT, 40);
+        model.addObject(bullet);
+
+        bullet.live(0.1f);
+
+        assertEquals(60, tank.getHitpoints());
+        assertTrue(bullet.isDestroyed());
+        assertEquals(new GridPoint2(3, 2), bullet.getCoordinates());
+    }
+
+    @Test
     public void bulletIsDestroyedAfterHittingATank() {
         Tank tank = new Tank(model, new GridPoint2(3, 2));
         model.addObject(tank);

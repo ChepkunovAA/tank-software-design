@@ -98,7 +98,7 @@ public class GameDesktopLauncher implements ApplicationListener {
                 .addKey(Input.Keys.D, MoveAction.RIGHT(playerTank))
                 .addKey(Input.Keys.RIGHT, MoveAction.RIGHT(playerTank))
                 .addKey(Input.Keys.SPACE, new ShootAction(playerTank))
-                .addKey(Input.Keys.L, new ToggleHealthBarsAction(healthBarVisibility));
+                .addKeyOnPress(Input.Keys.L, new ToggleHealthBarsAction(healthBarVisibility));
     }
 
     @Override

@@ -12,16 +12,27 @@ import java.util.Map;
  */
 public class KeyboardInputHandler implements InputHandler {
 
-    private final Map<Integer, AbstractAction> actionMap = new HashMap<>();
+    private final Map<Integer, AbstractAction> holdActions = new HashMap<>();
+    private final Map<Integer, AbstractAction> pressActions = new HashMap<>();
 
     public KeyboardInputHandler addKey(Integer key, AbstractAction action) {
-        actionMap.put(key, action);
+        holdActions.put(key, action);
+        return this;
+    }
+
+    public KeyboardInputHandler addKeyOnPress(Integer key, AbstractAction action) {
+        pressActions.put(key, action);
         return this;
     }
 
     @Override
     public AbstractAction getActionTriggered() {
-        for (Map.Entry<Integer, AbstractAction> entry: actionMap.entrySet()) {
+        for (Map.Entry<Integer, AbstractAction> entry : pressActions.entrySet()) {
+            if (Gdx.input.isKeyJustPressed(entry.getKey())) {
+                return entry.getValue();
+            }
+        }
+        for (Map.Entry<Integer, AbstractAction> entry : holdActions.entrySet()) {
             if (Gdx.input.isKeyPressed(entry.getKey())) {
                 return entry.getValue();
             }

@@ -38,9 +38,12 @@ public class GameWorldImpl implements GameWorld {
 
     public List<Tank> getTanks() {
         List<Tank> tanks = objectsOfType(Tank.class);
-        if (playerTank != null) {
+        tanks.removeIf(FieldObject::isDestroyed);
+        if (playerTank != null && !playerTank.isDestroyed()) {
             tanks.remove(playerTank);
             tanks.add(0, playerTank);
+        } else {
+            tanks.remove(playerTank);
         }
         return tanks;
     }
@@ -53,11 +56,15 @@ public class GameWorldImpl implements GameWorld {
     }
 
     public List<Tree> getTrees() {
-        return objectsOfType(Tree.class);
+        List<Tree> trees = objectsOfType(Tree.class);
+        trees.removeIf(FieldObject::isDestroyed);
+        return trees;
     }
 
     public List<Bullet> getBullets() {
-        return objectsOfType(Bullet.class);
+        List<Bullet> bullets = objectsOfType(Bullet.class);
+        bullets.removeIf(FieldObject::isDestroyed);
+        return bullets;
     }
 
     public void addPlayerTank(Tank tank) {
