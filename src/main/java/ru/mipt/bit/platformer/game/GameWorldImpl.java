@@ -13,6 +13,10 @@ import java.util.List;
 import java.util.Set;
 
 
+/**
+ * Adapter (in-memory): реализация порта {@link GameWorld}, хранящая состояние мира в памяти.
+ * Слой: infrastructure (adapter).
+ */
 public class GameWorldImpl implements GameWorld {
 
     private final List<FieldObject> objects = new ArrayList<>();

@@ -5,6 +5,10 @@ import ru.mipt.bit.platformer.objects.Tree;
 
 import static ru.mipt.bit.platformer.util.GdxGameUtils.moveRectangleAtTileCenter;
 
+/**
+ * Adapter: отрисовка доменного объекта {@link Tree}.
+ * Слой: infrastructure
+ */
 public class TreeRenderer extends FieldObjectRenderer<Tree> {
 
     private final TiledMapTileLayer groundLayer;

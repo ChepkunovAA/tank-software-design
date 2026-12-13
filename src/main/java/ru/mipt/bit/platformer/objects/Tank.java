@@ -13,6 +13,9 @@ import static java.lang.Integer.max;
 import static ru.mipt.bit.platformer.util.Direction.getDirectionByRotation;
 import static ru.mipt.bit.platformer.util.GdxGameUtils.continueProgress;
 
+/**
+ * Domain слой: танк с состоянием здоровья, движением и стрельбой.
+ */
 public class Tank extends FieldObject implements Healthable {
 
     private final GameWorld world;

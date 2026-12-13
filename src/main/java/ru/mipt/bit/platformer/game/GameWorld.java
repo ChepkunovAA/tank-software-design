@@ -8,6 +8,11 @@ import ru.mipt.bit.platformer.objects.Tree;
 
 import java.util.List;
 
+/**
+ * Port: абстракция игрового мира (хранилище объектов, границы, запросы/мутации состояния).
+ * Используется доменом и прикладным слоем; конкретная реализация подставляется снаружи.
+ * Слой: application
+ */
 public interface GameWorld {
 
     List<FieldObject> getObjects();

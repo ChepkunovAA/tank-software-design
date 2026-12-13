@@ -3,6 +3,10 @@ package ru.mipt.bit.platformer.graphic.renderer;
 import ru.mipt.bit.platformer.objects.Tank;
 import ru.mipt.bit.platformer.util.TileMovement;
 
+/**
+ * Adapter: отрисовка доменного объекта {@link Tank}.
+ * Слой: infrastructure
+ */
 public class TankRenderer extends FieldObjectRenderer<Tank> {
 
     private final TileMovement tileMovement;

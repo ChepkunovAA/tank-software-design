@@ -1,7 +1,7 @@
 package ru.mipt.bit.platformer.objects;
 
 /**
- * Object that has hitpoints and can therefore display a health bar.
+ * Domain слой: объект, имеющий здоровье и способный отображать health bar.
  */
 public interface Healthable {
 

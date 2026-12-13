@@ -9,6 +9,11 @@ import java.util.Properties;
 import static ru.mipt.bit.platformer.config.ConfigureConstants.LEVEL_FACTORY;
 import static ru.mipt.bit.platformer.config.ConfigureConstants.LEVEL_PROPERTIES;
 
+/**
+ * Adapter: выбирает конкретную реализацию {@link LevelFactory}
+ * на основе конфигурации и делегирует ей создание мира.
+ * Слой: infrastructure
+ */
 public class ConfiguredLevelFactory implements LevelFactory {
 
     private final LevelFactory delegate;

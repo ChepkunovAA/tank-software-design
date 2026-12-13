@@ -13,6 +13,11 @@ import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
 
+/**
+ * Adapter: реализует порт {@link ru.mipt.bit.platformer.game.WorldObserver},
+ * поддерживая отображение «объект мира -> renderer» и делегируя отрисовку конкретным рендерерам.
+ * Слой: infrastructure
+ */
 public class Scene implements WorldObserver {
 
     private final List<ObjectRenderer<?>> renderers;

@@ -6,6 +6,10 @@ import ru.mipt.bit.platformer.actions.AbstractAction;
 import java.util.HashMap;
 import java.util.Map;
 
+/**
+ * Adapter: реализация порта {@link InputHandler} поверх LibGDX-клавиатуры.
+ * Слой: infrastructure
+ */
 public class KeyboardInputHandler implements InputHandler {
 
     private final Map<Integer, AbstractAction> actionMap = new HashMap<>();

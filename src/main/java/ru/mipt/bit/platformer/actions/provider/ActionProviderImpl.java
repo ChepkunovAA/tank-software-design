@@ -7,6 +7,11 @@ import ru.mipt.bit.platformer.objects.Tank;
 import java.util.ArrayList;
 import java.util.List;
 
+/**
+ * Adapter: реализует {@link ActionProvider}, собирая команды NPC
+ * на основе текущего состояния мира и стратегии {@link NpcActionGenerator}.
+ * Слой: infrastructure
+ */
 public class ActionProviderImpl implements ActionProvider {
 
     private final GameWorld world;

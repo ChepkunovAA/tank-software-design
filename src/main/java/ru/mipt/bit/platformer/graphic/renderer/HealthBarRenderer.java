@@ -7,6 +7,10 @@ import ru.mipt.bit.platformer.objects.FieldObject;
 import ru.mipt.bit.platformer.objects.Healthable;
 
 
+/**
+ * Adapter: добавляет отображение health bar к другому {@link ObjectRenderer}.
+ * Слой: infrastructure
+ */
 public class HealthBarRenderer<T extends FieldObject & Healthable> implements ObjectRenderer<T> {
 
     private final ObjectRenderer<T> delegate;

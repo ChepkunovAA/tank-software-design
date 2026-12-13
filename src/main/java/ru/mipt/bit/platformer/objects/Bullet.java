@@ -8,6 +8,9 @@ import java.util.List;
 
 import static ru.mipt.bit.platformer.util.GdxGameUtils.continueProgress;
 
+/**
+ * Domain слой: снаряд, движущийся по полю и наносящий урон при столкновении.
+ */
 public class Bullet extends FieldObject {
 
     private final GameWorld world;

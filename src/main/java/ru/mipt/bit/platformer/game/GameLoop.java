@@ -7,6 +7,11 @@ import java.util.ArrayList;
 import java.util.List;
 
 
+/**
+ * Выполняет игровой тик —
+ * применяет команды, продвигает состояние объектов и удаляет уничтоженные.
+ * Слой: application.
+ */
 public class GameLoop {
 
     private final GameWorld storage;

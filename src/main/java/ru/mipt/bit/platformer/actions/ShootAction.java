@@ -2,6 +2,10 @@ package ru.mipt.bit.platformer.actions;
 
 import ru.mipt.bit.platformer.objects.Tank;
 
+/**
+ * Попытка выстрела танка.
+ * Слой: application.
+ */
 public class ShootAction implements AbstractAction {
     private final Tank tank;
 

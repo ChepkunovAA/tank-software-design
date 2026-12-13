@@ -15,6 +15,10 @@ import static ru.mipt.bit.platformer.config.ConfigureConstants.FIELD_HEIGHT;
 import static ru.mipt.bit.platformer.config.ConfigureConstants.FIELD_WIDTH;
 import static ru.mipt.bit.platformer.util.PropertyReader.readLevelProperties;
 
+/**
+ * Adapter: реализация порта {@link LevelFactory}, генерирующая случайный уровень.
+ * Слой: infrastructure.
+ */
 public class RandomLevelFactory implements LevelFactory {
 
     private static final String TREE_PROBABILITY_PROPERTY = "tree.probability";

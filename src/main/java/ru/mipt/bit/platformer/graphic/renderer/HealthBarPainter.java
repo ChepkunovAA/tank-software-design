@@ -6,6 +6,10 @@ import com.badlogic.gdx.graphics.Texture;
 import com.badlogic.gdx.graphics.g2d.Batch;
 import com.badlogic.gdx.math.Rectangle;
 
+/**
+ * Низкоуровневая отрисовка полоски здоровья.
+ * Слой: infrastructure.
+ */
 public class HealthBarPainter {
 
     private static final Color BACKGROUND = Color.GRAY;

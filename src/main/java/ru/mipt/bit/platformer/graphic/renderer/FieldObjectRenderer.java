@@ -9,6 +9,10 @@ import ru.mipt.bit.platformer.objects.FieldObject;
 import static ru.mipt.bit.platformer.util.GdxGameUtils.createBoundingRectangle;
 import static ru.mipt.bit.platformer.util.GdxGameUtils.drawTextureRegionUnscaled;
 
+/**
+ * Adapter: общая реализация {@link ObjectRenderer} для текстурных объектов.
+ * Слой: infrastructure
+ */
 public abstract class FieldObjectRenderer<T extends FieldObject> implements ObjectRenderer<T> {
 
     private final Class<T> objectType;

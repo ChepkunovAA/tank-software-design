@@ -3,6 +3,9 @@ package ru.mipt.bit.platformer.actions;
 import ru.mipt.bit.platformer.objects.Tank;
 import ru.mipt.bit.platformer.util.Direction;
 
+/**
+ * Слой application: попытка перемещения танка в заданном направлении.
+ */
 public class MoveAction implements AbstractAction {
 
     private final Tank tank;

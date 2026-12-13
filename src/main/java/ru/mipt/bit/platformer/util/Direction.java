@@ -2,6 +2,9 @@ package ru.mipt.bit.platformer.util;
 
 import com.badlogic.gdx.math.GridPoint2;
 
+/**
+ * Слой domain: направление движения/поворота на игровом поле.
+ */
 public enum Direction {
 
     UP(0, 1, 90f),

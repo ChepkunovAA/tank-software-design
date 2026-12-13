@@ -1,5 +1,9 @@
 package ru.mipt.bit.platformer.config;
 
+/**
+ * Статические константы конфигурации приложения.
+ * Слой: infrastructure.
+ */
 public class ConfigureConstants {
     public static String TANK_TEXTURE = "images/tank_blue.png";
     public static String TREE_TEXTURE = "images/greenTree.png";

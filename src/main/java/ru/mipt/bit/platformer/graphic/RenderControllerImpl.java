@@ -7,6 +7,10 @@ import com.badlogic.gdx.maps.tiled.TiledMap;
 
 import static ru.mipt.bit.platformer.util.GdxGameUtils.createSingleLayerMapRenderer;
 
+/**
+ * Adapter: реализация порта {@link RenderController}
+ * Слой: infrastructure
+ */
 public class RenderControllerImpl implements RenderController {
 
     private final TiledMap level;

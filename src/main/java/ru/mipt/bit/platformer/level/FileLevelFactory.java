@@ -16,6 +16,10 @@ import java.util.List;
 
 import static ru.mipt.bit.platformer.config.ConfigureConstants.LEVEL_FILE;
 
+/**
+ * Adapter: реализация порта {@link LevelFactory}, загружающая уровень из текстового ресурса.
+ * Слой: infrastructure
+ */
 public class FileLevelFactory implements LevelFactory {
 
     private static final char EMPTY_CELL = '_';

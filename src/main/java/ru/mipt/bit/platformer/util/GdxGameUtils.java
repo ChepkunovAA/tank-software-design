@@ -17,6 +17,10 @@ import java.util.NoSuchElementException;
 
 import static com.badlogic.gdx.math.MathUtils.clamp;
 
+/**
+ * Вспомогательные функции для работы с тайлами, картой и отрисовкой.
+ * Слой: infrastructure.
+ */
 public final class GdxGameUtils {
 
     private GdxGameUtils() {

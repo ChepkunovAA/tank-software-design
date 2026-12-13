@@ -11,6 +11,10 @@ import java.util.Random;
 
 import static ru.mipt.bit.platformer.util.PropertyReader.readLevelProperties;
 
+/**
+ * Adapter: реализация порта {@link NpcActionGenerator} со случайным выбором действия.
+ * Слой: infrastructure
+ */
 public class RandomNpcActionGenerator implements NpcActionGenerator {
 
     private static final String NPC_AGGRESSION_PROPERTY = "npc.aggression";

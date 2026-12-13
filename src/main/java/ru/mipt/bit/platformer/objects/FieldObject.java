@@ -5,6 +5,9 @@ import com.badlogic.gdx.math.GridPoint2;
 import java.util.Collections;
 import java.util.Set;
 
+/**
+ * Domain слой: базовый игровой объект поля с координатами, поворотом и жизненным циклом.
+ */
 public abstract class FieldObject {
 
     protected GridPoint2 coordinates;

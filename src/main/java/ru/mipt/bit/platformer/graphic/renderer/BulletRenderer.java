@@ -3,6 +3,10 @@ package ru.mipt.bit.platformer.graphic.renderer;
 import ru.mipt.bit.platformer.objects.Bullet;
 import ru.mipt.bit.platformer.util.TileMovement;
 
+/**
+ * Adapter: отрисовка доменного объекта {@link Bullet}.
+ * Слой: infrastructure
+ */
 public class BulletRenderer extends FieldObjectRenderer<Bullet> {
 
     private final TileMovement tileMovement;

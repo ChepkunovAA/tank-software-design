@@ -6,6 +6,10 @@ import java.util.Properties;
 
 import static ru.mipt.bit.platformer.config.ConfigureConstants.LEVEL_PROPERTIES;
 
+/**
+ * Чтение properties-ресурсов из classpath.
+ * Слой: infrastructure.
+ */
 public class PropertyReader {
     public static Properties readLevelProperties() {
         Properties properties = new Properties();

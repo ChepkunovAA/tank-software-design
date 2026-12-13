@@ -1,5 +1,9 @@
 package ru.mipt.bit.platformer.graphic;
 
+/**
+ * Слой application: хранит состояние видимости health bar,
+ * переключаемое командой и читаемое графическим адаптером.
+ */
 public class HealthBarVisibility {
 
     private boolean visible;
