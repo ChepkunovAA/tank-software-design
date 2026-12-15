@@ -17,6 +17,10 @@ import java.util.NoSuchElementException;
 
 import static com.badlogic.gdx.math.MathUtils.clamp;
 
+/**
+ * Вспомогательные функции для работы с тайлами, картой и отрисовкой.
+ * Слой: infrastructure.
+ */
 public final class GdxGameUtils {
 
     private GdxGameUtils() {
@@ -83,7 +87,7 @@ public final class GdxGameUtils {
     }
 
     public static float continueProgress(float previousProgress, float deltaTime, float speed) {
-        return clamp(previousProgress + deltaTime / speed, 0f, 1f);
+        return clamp(previousProgress + deltaTime * speed, 0f, 1f);
     }
 
     private static Vector2 calculateTileCenter(TiledMapTileLayer tileLayer, GridPoint2 tileCoordinates) {
